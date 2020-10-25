@@ -12,4 +12,8 @@ Marco Emilio Rodríguez Serrano
 
 ## Archivos
 
+El proyecto se compone de 2 archivos:
 
+> * webscraping_cpus.py:
+
+> * int-downloader.py:
