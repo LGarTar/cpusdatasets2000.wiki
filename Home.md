@@ -5,6 +5,7 @@ Este repositorio se ha creado para la práctica 1 de la asignatura Tiplología y
 Componentes del grupo de la práctica:
 
 Luís García Tarraga
+
 Marco Emilio Rodríguez Serrano
 
 
