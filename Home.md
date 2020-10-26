@@ -16,5 +16,7 @@ Marco Emilio Rodríguez Serrano
 
 El proyecto se compone de 2 archivos:
 
-> * webscraping_cpus.py: Se trata del bucle principal, lee la lista desplegable de años de la página principal. A partir de esta lista de años, inicia un bucle para listar todas las CPUs por año. A partir de cada listado de CPUs, recorre cada fila y llama a una función para extraer todos los datos de la CPU seleccionada.
-> * int-downloader.py:
+> * webscraping_cpus.py: Se trata del bucle principal, lee la lista desplegable de años de la página principal. A partir de esta lista de años, inicia un bucle para listar todas las CPUs por año. A partir de cada listado de CPUs, recorre cada fila y llama a un objeto de clase CPUData para extraer todos los datos de la CPU seleccionada.
+> * int-downloader.py: Contiene la clase CPUData que permite a partir de una url a una CPU concreta extraer todos los detalles de la CPU y bajar las imágenes asociadas.
+
+
